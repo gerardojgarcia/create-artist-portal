@@ -1,0 +1,17 @@
+
+
+{
+  "name": "__APP_NAME__",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "dev:web": "npm run dev --workspace=__ORG_SCOPE__/web",
+    "dev:api": "npm run dev --workspace=__ORG_SCOPE__/api",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces"
+  }
+}

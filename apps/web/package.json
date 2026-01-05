@@ -1,0 +1,10 @@
+
+{
+  "name": "__ORG_SCOPE__/web",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev --port __WEB_PORT__",
+    "build": "nuxt build",
+    "typecheck": "nuxt typecheck"
+  }
+}
